@@ -6,6 +6,16 @@ Er moet een visitekaartje worden gemaakt met HTML, CSS en JavaScript. Dit visite
 
 Ik wist tijdens het ontwerpen totaal niet welke kant ik op wilde gaan omtrent design met mijn visitekaartje. Uiteindelijk heb ik op internet een aantal voorbeelden gezocht van mooie visitekaartjes. Ik heb uit deze visitekaartjes een selectie gemaakt van sterke en zwakke(re) punten. Hierna ben ik begonnen met het ontwerpen van mijn eigen visitekaartje met de sterke en zwakke punten van de voorbeeld visitekaartjes in mijn achterhoofd. Mijn uiteindelijke schetsen staan hieronder:
 
+### Mijn eerste schets:
 <img src="https://github.com/boudewijnbout/fdnd-visitekaartje-autonomous/blob/master/assets/Schets-1.jpg" width="600">
 
+### Mijn tweede schets:
 <img src="https://github.com/boudewijnbout/fdnd-visitekaartje-autonomous/blob/master/assets/Schets-2.jpg" width="600" height="250">
+
+## Bouwen
+
+Bij de bouwfase begon ik met het opzetten van een logische projectstructuur. Denk hierbij aan een logische en goede plek voor afbeeldingen, css bestanden enzovoort. Vervolgens heb ik alle GitHub en git zaken geregeld, zodat ik mijn code online kon opslaan. Hierna kon het echte bouwen beginnen, hiermee begon ik met het stijlen van de achtergrond van de website. Hierna begon ik maken met het visitekaartje zelf. In mijn geval was dit een `div` die ik met `width` en `height` de styling gaf die het leek lijken op een echt visitekaartje.   
+
+## Integreren
+
+
