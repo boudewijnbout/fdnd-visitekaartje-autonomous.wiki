@@ -18,4 +18,8 @@ Bij de bouwfase begon ik met het opzetten van een logische projectstructuur. Den
 
 ## Integreren
 
+Integratie ging bij dit project in het project online zetten via GitHub pages. Dit was een vrij makkelijk proces: Eerst moest je het project gewoon naar GitHub pushen, vervolgens moest je GitHub pages aanzetten tot slot deed GitHub pages de rest en werd de applicatie automatisch gehost op een door GitHub gemaakte link. Hierdoor staat mijn visitekaartje echt online.
 
+## Testen
+
+Testen van dit project ging uiteraard tijdens het realiseren van het project, maar ook nadat mijn visitekaartje was gepubliceerd via GitHub pages keek ik heel zorgvuldig of alles nog zo werkte als in mijn lokale omgeving.
