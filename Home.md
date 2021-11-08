@@ -8,4 +8,4 @@ Ik wist tijdens het ontwerpen totaal niet welke kant ik op wilde gaan omtrent de
 
 <img src="https://github.com/boudewijnbout/fdnd-visitekaartje-autonomous/blob/master/assets/Schets-1.jpg" width="600">
 
-<img src="https://github.com/boudewijnbout/fdnd-visitekaartje-autonomous/blob/master/assets/Schets-1.jpg" width="600">
+<img src="https://github.com/boudewijnbout/fdnd-visitekaartje-autonomous/blob/master/assets/Schets-2.jpg" width="600" height="250">
