@@ -5,3 +5,4 @@ Er moet een visitekaartje worden gemaakt met HTML, CSS en JavaScript. Dit visite
 ## Ontwerpen
 
 Ik wist tijdens het ontwerpen totaal niet welke kant ik op wilde gaan omtrent design met mijn visitekaartje. Uiteindelijk heb ik op internet een aantal voorbeelden gezocht van mooie visitekaartjes. Ik heb uit deze visitekaartjes een selectie gemaakt van sterke en zwakke(re) punten. Hierna ben ik begonnen met het ontwerpen van mijn eigen visitekaartje met de sterke en zwakke punten van de voorbeeld visitekaartjes in mijn achterhoofd. Mijn uiteindelijke schetsen staan hieronder:
+
